@@ -26,7 +26,7 @@ os.system("pip install --upgrade ScraGet")
 
 # Common data:
 Some pieces of information are common to all classes(user,project,etc).
+**object** here is a _class_
 ```
-"""object below is the variable created from classes. """
 object.response_time #returns request time from API
 ```
