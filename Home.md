@@ -10,6 +10,3 @@ To upgrade:
 pip install --upgrade ScraGet
 ```
 
-## User:
-### Scratch
-### ScratchDB
