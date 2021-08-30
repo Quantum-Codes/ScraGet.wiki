@@ -22,7 +22,7 @@ print(user.id) #print required info from data**
 ```
 
 ### **Data:
-```python
+```
       self.username #returns username
       self.id #returns user id
       self.pfp #returns PFP link (size:90×90)
