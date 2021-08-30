@@ -23,7 +23,7 @@ print(user.id) #print required info from data**
 
 ### **Data:
 ```python
- user.username #returns username
+      self.username #returns username
       self.id #returns user id
       self.pfp #returns PFP link (size:90×90)
       self.join_date #returns joining date
