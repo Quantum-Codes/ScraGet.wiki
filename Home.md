@@ -1,6 +1,8 @@
 Welcome to the ScraGet wiki!<br>
 Here is a detailed guide to help you use this package!<br>
 
+# Install and upgrade
+
 ## Installation: (in terminal)
 ```
 pip install ScraGet
@@ -22,3 +24,4 @@ import os
 os.system("pip install --upgrade ScraGet")
 ```
 
+# Common data:
