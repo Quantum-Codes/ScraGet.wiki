@@ -8,7 +8,9 @@ user.updateScratch("griffpatch") #update data
 print(user.id) #print required info from data*
 ```
 
-### 
+### *Data:
+```
+```
 
 ## ScratchDB:
 ```python
