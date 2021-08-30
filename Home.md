@@ -9,3 +9,5 @@ To upgrade:
 ```
 pip install --upgrade ScraGet
 ```
+
+### User:
