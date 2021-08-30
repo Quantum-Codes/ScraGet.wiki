@@ -28,5 +28,6 @@ os.system("pip install --upgrade ScraGet")
 Some pieces of information are common to all classes(user,project,etc).<br>
 **object** here is a _class_
 ```
+object.status_code #returns https status codes. (This library only uses https lol)
 object.response_time #returns request time from API
 ```
