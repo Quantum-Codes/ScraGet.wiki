@@ -3,9 +3,9 @@ You can get User data from both Scratch and ScratchDB
 ## Scratch:
 ```python
 from ScraGet import ScraGet #import package
-user = ScraGet.get_user() #create object
-user.updateScratch("griffpatch") #update data
-print(user.id) #print required info from data*
+project = ScraGet.get_project() #create object
+project.updateScratch(476678019) #update data
+print(project.title) #print required info from data*
 ```
 
 ### *Data:
@@ -15,9 +15,9 @@ print(user.id) #print required info from data*
 ## ScratchDB:
 ```python
 from ScraGet import ScraGet #import package
-user = ScraGet.get_user() #create object
-user.updateScratchDB("griffpatch") #update data
-print(user.id) #print required info from data**
+project = ScraGet.get_project() #create object
+project.updateScratchDB("griffpatch") #update data
+print(project.title) #print required info from data**
 ```
 
 ### **Data:
