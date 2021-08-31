@@ -10,7 +10,16 @@ print(user.id) #print required info from data*
 
 ### *Data:
 ```
-
+user.username = info["username"]
+user.id = info["id"]
+user.join_date = info["history"]["joined"]
+user.scratchteam = info["scratchteam"]
+user.profile_stats = info["profile"]
+user.profile_id = info["profile"]["id"]
+user.pfp = info["profile"]["images"]["90x90"]
+user.country = info["profile"]["country"]
+user.AboutMe = info["profile"]["bio"]
+user.wiwo = info["profile"]["status"]
 ```
 
 ## ScratchDB:
