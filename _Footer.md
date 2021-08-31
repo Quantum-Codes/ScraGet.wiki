@@ -1,1 +1,1 @@
-footer
+Any API you know not covered by this library? Any mistake in this wiki? Create an [issue](https://github.com/Quantum-Codes/ScraGet/issues)!
