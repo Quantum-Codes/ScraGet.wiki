@@ -46,3 +46,6 @@ user.rank #returns a dictionary of ranks in the whole Scratch website
 user.stats #returns a dictionary of statistics about followers, loves, etc
 
 ```
+
+# User Extra:
+Messages, and.... uh..
