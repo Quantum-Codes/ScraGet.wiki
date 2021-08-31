@@ -16,7 +16,7 @@ print(project.title) #print required info from data*
 ```python
 from ScraGet import ScraGet #import package
 project = ScraGet.get_project() #create object
-project.updateScratchDB("griffpatch") #update data
+project.updateScratchDB(476678019) #update data
 print(project.title) #print required info from data**
 ```
 
