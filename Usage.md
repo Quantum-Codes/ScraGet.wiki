@@ -10,16 +10,16 @@ print(user.id) #print required info from data*
 
 ### *Data:
 ```
-user.username = info["username"]
-user.id = info["id"]
-user.join_date = info["history"]["joined"]
-user.scratchteam = info["scratchteam"]
-user.profile_stats = info["profile"]
-user.profile_id = info["profile"]["id"]
-user.pfp = info["profile"]["images"]["90x90"]
-user.country = info["profile"]["country"]
-user.AboutMe = info["profile"]["bio"]
-user.wiwo = info["profile"]["status"]
+user.username #returns username 
+user.id #returns user id
+user.join_date #returns joindate
+user.scratchteam #returns if scratchteam or not.(true or false)
+user.profile_stats #returns a dictionary of user info
+user.profile_id #returns some ID? I honestly don't know.. create a discussion and inform me
+user.pfp #returns a 90×90 sized image
+user.country #returns country of user
+user.AboutMe # about me of user
+user.wiwo # what I'm working on of user
 ```
 
 ## ScratchDB:
