@@ -22,5 +22,19 @@ print(project.title) #print required info from data**
 
 ### **Data:
 ```python
-
+project.id
+project.thumbnail
+project.title
+project.description
+project.instructions
+project.public
+project.commenting
+project.author
+project.created
+project.last_modified
+project.shared
+project.ranks
+project.stats
+project.remix
+project.metadata
 ```
