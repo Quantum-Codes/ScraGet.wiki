@@ -1,15 +1,28 @@
-# User:
-You can get User data from both Scratch and ScratchDB
+# Studios:
+You can get Studio data from only Scratch.
 ## Scratch:
 ```python
 from ScraGet import ScraGet #import package
-user = ScraGet.get_user() #create object
-user.updateScratch("griffpatch") #update data
-print(user.id) #print required info from data*
+studios = ScraGet.get_studio() #create object
+studios.updateScratch(28380734) #update data
+print(studios.title) #print required info from data*
 ```
 
 ### *Data:
 ```python
+studios.id
+studios.title
+studios.owner
+studios.description
+studios.visibility
+studios.public
+studios.open
+studios.com_allow
+studios.image
+studios.created
+studios.modified
+studios.history
+studios.stats
 ```
 
 ## ScratchDB:
