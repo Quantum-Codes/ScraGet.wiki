@@ -1,5 +1,7 @@
 Welcome to the ScraGet wiki!<br>
 Here is a detailed guide to help you use this package!<br>
+**ONLY project, user and Studio pages are complete..**
+**user page still needs more editing but currentlyis well documented**
 
 # Install and upgrade
 
@@ -29,5 +31,5 @@ Some pieces of information are common to all classes(user,project,etc).<br>
 **object** here is a _class_
 ```
 object.status_code #returns https status codes. (This library only uses https lol)
-object.response_time #returns request time from API
+object.response_time #returns request time from API (coming soon)
 ```
