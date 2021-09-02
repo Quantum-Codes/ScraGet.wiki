@@ -1,5 +1,5 @@
 # Project:
-You can get User data from both Scratch and ScratchDB
+You can get Project data from both Scratch and ScratchDB
 ## Scratch:
 ```python
 from ScraGet import ScraGet #import package
