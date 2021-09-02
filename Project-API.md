@@ -10,6 +10,22 @@ print(project.title) #print required info from data*
 
 ### *Data:
 ```python
+project.id
+project.title
+project.description
+project.instructions
+project.visibility
+project.public
+project.commenting
+project.published
+project.author
+project.thumbnail
+project.images
+project.created
+project.last_modified
+project.shared
+project.stats
+project.remix
 ```
 
 ## ScratchDB:
