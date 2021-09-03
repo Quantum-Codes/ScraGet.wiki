@@ -32,7 +32,8 @@ post.topic_posts
 ⚠️**WARNING**⚠️
 ```txt
 post.topic_posts that returns the post count of the topic, MAY OR MAY NOT BE SET.
-This is because get_posts makes 2 requests. 1 for post and other for the topic. 
+This is because get_posts makes 2 requests. 1 for post and other for the topic.
+So, if topic request fails, this is the only data you will not get. 
 This is the ONLY BIT OF DATA that is not provided in the post API and hence is requested from topic API.
 ```
 # Topic:
