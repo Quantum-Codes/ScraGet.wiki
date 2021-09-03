@@ -1,5 +1,6 @@
 Note:
-A topic is a post. A post can have both topic ID and post ID if the post is a topic (or `#1` in the thread)
+A topic is a post. A post can have both topic ID and post ID if the post is a topic (or `#1` in the thread).<br>
+Example: search for post 5162254 and topic 507551.
 # Post:
 You can get User data from only ScratchDB
 ## Scratch:
@@ -10,7 +11,7 @@ BTW Scratch does have Post API that **only returns BBcode of post**. ScraGet wil
 ```python
 from ScraGet import ScraGet #import package
 post = ScraGet.get_post() #create object
-post.updateScratchDB(pkkkkk) #update data
+post.updateScratchDB(5162254) #update data
 print(post.id) #print required info from data**
 ```
 
