@@ -29,7 +29,8 @@ post.closed
 post.deleted
 post.topic_posts
 ```
-```disclaimer
+⚠️**WARNING**⚠️
+```txt
 post.topic_posts that returns the post count of the topic, MAY OR MAY NOT BE SET.
 This is because get_posts makes 2 requests. 1 for post and other for the topic. 
 This is the ONLY BIT OF DATA that is not provided in the post API and hence is requested from topic API.
