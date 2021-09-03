@@ -3,8 +3,8 @@ You can get User data from both Scratch and ScratchDB
 ## Scratch:
 ```python
 from ScraGet import ScraGet #import package
-user = ScraGet.get_frontpage() #create object
-user.updateScratch() #update data. NO ARGUEMENT GOES IN THE FUNCTION
+frontpage = ScraGet.get_frontpage() #create object
+frontpage.updateScratch() #update data. NO ARGUEMENT GOES IN THE FUNCTION
 print(frontpage.top_loved) #print required info from data*
 ```
 
