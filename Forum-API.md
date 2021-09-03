@@ -18,25 +18,16 @@ print(post.id) #print required info from data**
 ```
 
 # Topic:
-You can get User data from both Scratch and ScratchDB
+You can get User data from ONLY ScratchDB
 ## Scratch:
-```python
-from ScraGet import ScraGet #import package
-user = ScraGet.get_user() #create object
-user.updateScratch("griffpatch") #update data
-print(user.id) #print required info from data*
-```
-
-### *Data:
-```python
-```
+I think i clearly explained it above...
 
 ## ScratchDB:
 ```python
 from ScraGet import ScraGet #import package
-user = ScraGet.get_user() #create object
-user.updateScratchDB("griffpatch") #update data
-print(user.id) #print required info from data**
+topic = ScraGet.get_topic() #create object
+topic.updateScratchDB("griffpatch") #update data
+print(topic.id) #print required info from data**
 ```
 
 ### **Data:
