@@ -64,6 +64,7 @@ user_extras.messages_response_time
 user_extras.messages_status_code
 user_extras.messages
 
+user_extras.profile_status_code
 user_extras.label_name
 user_extras.featured_project_data #raw data... better not use this lol
 user_extras.featured_project_id
