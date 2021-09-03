@@ -53,5 +53,14 @@ print(topic.id) #print required info from data**
 
 ### **Data:
 ```python
-
+topic.id
+topic.title
+topic.category
+topic.closed
+topic.deleted
+topic.post_count
 ```
+
+Note: as you may have read the 1st paragraph of this page,<br>
+You know that a topic is a post. But in topic API, the post data is NOT returned<br>
+The topic information is only returned.
