@@ -60,5 +60,7 @@ print(user_extras.messages) #print required info from data*
 ```
 ### *Data:
 ```python
-
+user_extras.messages_response_time
+user_extras.messages_status_code
+user_extras.messages
 ```
