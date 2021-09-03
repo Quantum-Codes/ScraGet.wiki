@@ -63,4 +63,10 @@ print(user_extras.messages) #print required info from data*
 user_extras.messages_response_time
 user_extras.messages_status_code
 user_extras.messages
+
+user_extras.label_name
+user_extras.featured_project_data #raw data... better not use this lol
+user_extras.featured_project_id
+user_extras.creator_id
+user_extras.user
 ```
