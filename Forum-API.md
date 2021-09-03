@@ -1,3 +1,5 @@
+Note:
+A topic is a post. A post can have both topic ID and post ID if the post is a topic (AKA `#1` in the thread)
 # Post:
 You can get User data from only ScratchDB
 ## Scratch:
