@@ -48,4 +48,17 @@ user.stats #returns a dictionary of statistics about followers, loves, etc
 ```
 
 # User Extra:
-Messages, and.... uh..
+Only provided by Scratch.<br>
+Note that this class calls to multiple APIs... so it might be slower than other classes.
+
+## Scratch:
+```python
+from ScraGet import ScraGet #import package
+user_extras = ScraGet.get_user_extra() #create object
+user_extras.updateScratch("griffpatch") #update data
+print(user_extras.messages) #print required info from data*
+```
+### *Data:
+```python
+
+```
