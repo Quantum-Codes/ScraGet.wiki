@@ -10,6 +10,13 @@ print(user.id) #print required info from data*
 
 ### *Data:
 ```python
+frontpage.new_projects
+frontpage.top_remixed
+frontpage.design_studio
+frontpage.curated_projects
+frontpage.featured_studios
+frontpage.top_loved
+frontpage.featured_projects
 ```
 
 ## ScratchDB:
