@@ -1,7 +1,6 @@
 Welcome to the ScraGet wiki!<br>
 Here is a detailed guide to help you use this package!<br>
-**ONLY project, user and Studio pages are complete..**
-**user page still needs more editing but currentlyis well documented**
+**Docs are completed**
 
 # Install and upgrade
 
