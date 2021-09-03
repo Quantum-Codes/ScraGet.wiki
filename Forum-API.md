@@ -14,9 +14,26 @@ print(post.id) #print required info from data**
 
 ### **Data:
 ```python
-
+post.id
+post.username
+post.deleted
+post.editor
+post.posted
+post.last_edited
+post.contentHTML
+post.contentBB
+post.topic_id
+post.title
+post.category
+post.closed
+post.deleted
+post.topic_posts
 ```
-
+```disclaimer
+post.topic_posts that returns the post count of the topic, MAY OR MAY NOT BE SET.
+This is because get_posts makes 2 requests. 1 for post and other for the topic. 
+This is the ONLY BIT OF DATA that is not provided in the post API and hence is requested from topic API.
+```
 # Topic:
 You can get User data from ONLY ScratchDB
 ## Scratch:
