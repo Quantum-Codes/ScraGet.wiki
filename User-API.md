@@ -69,4 +69,11 @@ user_extras.featured_project_data #raw data... better not use this lol
 user_extras.featured_project_id
 user_extras.creator_id
 user_extras.user
+user_extras.creator
+user_extras.change_time
+user_extras.featured_project_label_id
+user_extras.title
+user_extras.thumbnail
+user_extras.pfp
+user_extras.id
 ```
