@@ -2,7 +2,7 @@
 You can get User data from only ScratchDB
 ## Scratch:
 Scratch API doesnt support posts :/ (feels weird while writing this line lol)
-BTW Scratch does have Post API that **only returns BBcode of post**. ScraGet will soon have feature to request it(Make PR someone)
+BTW Scratch does have Post API that **only returns BBcode of post**. ScraGet will soon have feature to request it(somebody, make a PR lol)
 
 ## ScratchDB:
 ```python
