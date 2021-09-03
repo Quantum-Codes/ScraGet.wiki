@@ -47,7 +47,7 @@ I think i clearly explained it above...
 ```python
 from ScraGet import ScraGet #import package
 topic = ScraGet.get_topic() #create object
-topic.updateScratchDB("griffpatch") #update data
+topic.updateScratchDB(507551) #update data
 print(topic.id) #print required info from data**
 ```
 
