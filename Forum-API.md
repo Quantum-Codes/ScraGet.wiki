@@ -15,8 +15,8 @@ print(user.id) #print required info from data*
 ## ScratchDB:
 ```python
 from ScraGet import ScraGet #import package
-user = ScraGet.get_user() #create object
-user.updateScratchDB("griffpatch") #update data
+user = ScraGet.get_post() #create object
+user.updateScratchDB() #update data
 print(user.id) #print required info from data**
 ```
 
