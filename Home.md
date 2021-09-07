@@ -5,7 +5,7 @@ Here is a detailed guide to help you use this package!<br>
 # Install and upgrade
 
 ## Installation: (in terminal)
-```
+```bash
 pip install ScraGet
 pip3 install ScraGet #Use this instead for MacOS. Also don't write anything beyond "ScraGet" word in command
 ```
@@ -17,7 +17,7 @@ os.system("pip3 install ScraGet") #For MacOS
 ```
 ## To upgrade: (in terminal)
 Upgrading installs the latest version.
-```
+```bash
 pip install --upgrade ScraGet
 pip3 install --upgrade ScraGet #Use this instead for MacOS. Also don't write anything beyond "ScraGet" word in command
 ```
