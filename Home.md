@@ -34,7 +34,7 @@ Some pieces of information are common to all classes(user,project,etc).<br>
 **object** here is a _class_
 ```
 object.status_code #returns https status codes. (This library only uses https lol)
-object.response_time #returns request time from API (coming soon)
+object.response_time #returns request time from API
 ```
 
 ### look at the sidebar on right to read usage n stuff
