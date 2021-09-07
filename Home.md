@@ -26,7 +26,7 @@ Upgrading installs the latest version.
 ```python
 import os
 os.system("pip install --upgrade ScraGet")
-os.system("pip3 install --upgrade ScraGet")
+os.system("pip3 install --upgrade ScraGet") #for MacOS
 ```
 
 # Common data:
