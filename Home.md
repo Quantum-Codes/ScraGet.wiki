@@ -13,6 +13,7 @@ pip3 install ScraGet #Use this instead for MacOS. Also don't write anything beyo
 ```python
 import os
 os.system("pip install ScraGet")
+os.system("pip3 install ScraGet") #For MacOS
 ```
 ## To upgrade: (in terminal)
 Upgrading installs the latest version.
@@ -25,6 +26,7 @@ Upgrading installs the latest version.
 ```python
 import os
 os.system("pip install --upgrade ScraGet")
+os.system("pip3 install --upgrade ScraGet")
 ```
 
 # Common data:
