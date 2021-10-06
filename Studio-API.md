@@ -12,7 +12,7 @@ print(studios.title) #print required info from data*
 ```python
 studios.id
 studios.title
-studios.owner
+studios.host_id
 studios.description
 studios.visibility
 studios.public
