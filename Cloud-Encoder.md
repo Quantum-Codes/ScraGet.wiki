@@ -8,7 +8,7 @@ encoder = ScraGet.encoder()
 x = encoder.encode(data) #Data only should be in list format
 print(f"encoded: {x}")
 ```
-The data should only be a list. It can be a single item list too!
+The data should only be a list. It can be a single item list too! Items in list can be int, str and float!
 
 # Decoder:
 ```py
@@ -16,6 +16,6 @@ from ScraGet import ScraGet
 encoder = ScraGet.encoder()
 x = encoder.encode(["hey! how are you?"]) #encoding the list
 print(f"decoded: {encoder.decode(x)}") #decoding and printing
-print(encoder.decode(120045003456789000))
+print(encoder.decode(120045003456789000)) #decoding by directly inputting number. Can be int or str
 ```
 Note that the value to decode **should not be of odd number of digits** and should be a**whole number**
