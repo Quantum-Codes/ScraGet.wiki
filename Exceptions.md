@@ -14,5 +14,6 @@ except Exceptions.UserNotFound:
 ```
 You can do the same with other exceptions. Just replace the `<the exception>` in `Exceptions.<the exception>` to catch a different error.
 
+<br><br>
 
 Did you get an error caused internally by ScraGet but didn't get an error from exceptions list? Make an [issue](https://github.com/Quantum-Codes/ScraGet/issues)!
