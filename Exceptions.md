@@ -12,3 +12,4 @@ try: #to handle error
 except Exceptions.UserNotFound:
   print("OH..  this user doesn't exist!!")
 ```
+You can do the same with other exceptions. Just replace the `<the exception>` in `Exceptions.<the exception>` to catch a different error
