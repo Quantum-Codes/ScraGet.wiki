@@ -1,6 +1,6 @@
 # Catching exceptions:
 
-You can find the full list of exceptions <link here>.
+You can find the full list of exceptions [here](https://github.com/Quantum-Codes/ScraGet/blob/master/ScraGet/Exceptions.py).
 
 To catch an exception:
 ```python
@@ -15,4 +15,4 @@ except Exceptions.UserNotFound:
 You can do the same with other exceptions. Just replace the `<the exception>` in `Exceptions.<the exception>` to catch a different error.
 
 
-Did you get an error caused internally by ScraGet but didn't get an error from exceptions list? Make an issue!
+Did you get an error caused internally by ScraGet but didn't get an error from exceptions list? Make an [issue](https://github.com/Quantum-Codes/ScraGet/issues)!
