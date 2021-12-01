@@ -2,7 +2,7 @@
 
 You can find the full list of exceptions <link here>.
 
-To catch am exception:
+To catch an exception:
 ```python
 from ScraGet import ScraGet, Exceptions #Importing the exceptions
 
