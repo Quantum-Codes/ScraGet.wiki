@@ -12,4 +12,7 @@ try: #to handle error
 except Exceptions.UserNotFound:
   print("OH..  this user doesn't exist!!")
 ```
-You can do the same with other exceptions. Just replace the `<the exception>` in `Exceptions.<the exception>` to catch a different error
+You can do the same with other exceptions. Just replace the `<the exception>` in `Exceptions.<the exception>` to catch a different error.
+
+
+Did you get an error caused internally by ScraGet but didn't get an error from exceptions list? Make an issue!
