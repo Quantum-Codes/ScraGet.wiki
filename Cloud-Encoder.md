@@ -16,6 +16,6 @@ from ScraGet import ScraGet
 encoder = ScraGet.encoder()
 x = encoder.encode(["hey! how are you?"]) #encoding the list
 print(f"decoded: {encoder.decode(x)}") #decoding and printing
-print(encoder.decode(120045003456789000)) #decoding by directly inputting number. Can be int or str
+print(encoder.decode("120045003456789000")) #decoding by directly inputting number. Must be str because of limitation of prefix 0 in int...
 ```
 Note that the value to decode **should not be of odd number of digits** and should be a **whole number**
