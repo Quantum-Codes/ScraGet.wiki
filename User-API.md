@@ -49,7 +49,7 @@ user.stats #returns a dictionary of statistics about followers, loves, etc
 
 # User Extra:
 Only provided by Scratch.<br>
-Note that this class calls to multiple APIs... so it might be slower than other classes.
+Note that this class calls to multiple APIs... so it might be slower than other classes. <br>
 
 ## Scratch:
 ```python
@@ -61,10 +61,13 @@ print(user_extras.messages) #print required info from data*
 ### *Data:
 ```python
 user_extras.messages_response_time
+user_extras.messages_response_object #raw response object
 user_extras.messages_status_code
 user_extras.messages
 
 user_extras.profile_status_code
+user_extras.profile_response_time
+user_extras.profile_response_object #raw response object
 user_extras.label_name
 user_extras.featured_project_data #raw data... better not use this lol
 user_extras.featured_project_id
