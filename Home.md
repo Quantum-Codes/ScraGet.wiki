@@ -31,7 +31,7 @@ os.system("pip3 install --upgrade ScraGet") #for MacOS
 
 # Common data:
 Some pieces of information are common to all classes(user,project,etc).<br>
-**object** here is a _class_
+**object** here is a _class_. <br>
 The common data is not applicable for [users_extra](https://github.com/Quantum-Codes/ScraGet/wiki/User-API#user-extra)
 ```
 object.status_code #returns https status codes. (This library only uses https lol)
