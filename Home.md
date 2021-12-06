@@ -32,9 +32,11 @@ os.system("pip3 install --upgrade ScraGet") #for MacOS
 # Common data:
 Some pieces of information are common to all classes(user,project,etc).<br>
 **object** here is a _class_
+The common data is not applicable for get_users_extra
 ```
 object.status_code #returns https status codes. (This library only uses https lol)
 object.response_time #returns request time from API
+object.response_object #returns the while response object
 ```
 
 ### look at the sidebar on right to read usage n stuff
