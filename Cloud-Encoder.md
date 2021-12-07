@@ -1,4 +1,4 @@
-Note: If you are using this feature to encode/decode clouddata from scratch, you need to use this encoder only (Scratch side): _**finding link currently**_ <br>
+Note: If you are using this feature to encode/decode clouddata from scratch, you need to use this encoder only (Scratch side): [Scratch encoder/decoder ](https://turbowarp.org/612234701/editor) <br>
 
 # Encoder:
 ```py
