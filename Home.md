@@ -39,4 +39,4 @@ object.response_time #returns request time from API
 object.response_object #returns the while response object
 ```
 
-### look at the sidebar on right to read usage n stuff
+### look at the sidebar on right to read usage and other stuff
