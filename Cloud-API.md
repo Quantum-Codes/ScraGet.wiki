@@ -33,4 +33,7 @@ Cloud.type #the action of cloud change (set,delete, etc...)
 Cloud.var #variable name
 Cloud.value #the cloud value
 Cloud.time #time when the change happened
+
+Cloud.thread #given when NewThread = True. This contains the thread object
+Cloud.stop #this is used to check whether the scanner is running or stopped
 ```
