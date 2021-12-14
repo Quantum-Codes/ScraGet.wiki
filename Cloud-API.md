@@ -28,7 +28,7 @@ This is a feature where the package **continuously scans** the cloud for changes
 from ScraGet import ScraGet
 Cloud = ScraGet.cloud()
 @Cloud.scan(ID="612229554",delay=1,NewThread=False) #params explained below
-def hello(change): #your function with code here
+def hello(change): #change parameter is automatically passed.
   print(change.var)
 ```
 
