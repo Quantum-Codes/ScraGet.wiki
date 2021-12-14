@@ -32,8 +32,8 @@ def hello(change): #change parameter is automatically passed.
   print(change.var)
 ```
 #### Parameters:
-`ID` - (str) here, you need to enter the project ID of the project you want to scan. It's mandatory
-`delay` - (int) You need to set the delay between 2 scans. Note that it's better to set a high delay if this code is going to run for a long time. Better set it to 1 second or more. You will not lose data until 100 people change cloud variables.
+`ID` - (str) here, you need to enter the project ID of the project you want to scan. It's mandatory.<br>
+`delay` - (int) You need to set the delay between 2 scans. Note that it's better to set a high delay if this code is going to run for a long time. Better set it to 1 second or more. You will not lose data until 100 people change cloud variables.<br>
 
 ### Data:
 ```python
