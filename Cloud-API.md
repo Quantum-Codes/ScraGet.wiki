@@ -1,3 +1,5 @@
+PAGE WIP
+
 # Cloud:
 You can request Cloud data from Scratch API only.
 
@@ -16,3 +18,19 @@ data.cloud_data #yes. That's it.
 
 ## ScratchDB:
 ScratchDB doesn't support/return Cloud data.
+
+
+# Cloud scanner:
+
+### Data:
+```python
+Cloud.change_log #list of all changes
+
+#all the below is related to the 1st item of change_log
+Cloud.recent #1st item of the change
+Cloud.user #person who changed the cloud most recently
+Cloud.type #the action of cloud change (set,delete, etc...)
+Cloud.var #variable name
+Cloud.value #the cloud value
+Cloud.time #time when the change happened
+```
