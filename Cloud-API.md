@@ -9,7 +9,10 @@ data.updateScratch("431041540",limit="10",offset="0") #update data
 print(data.cloud_data) #print required info
 ```
 
-## Data:
+### *Data:
 ```python
 data.cloud_data #yes. That's it. 
 ```
+
+## ScratchDB:
+ScratchDB doesn't support/return Cloud data.
