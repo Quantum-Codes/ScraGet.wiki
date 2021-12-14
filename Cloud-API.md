@@ -23,6 +23,13 @@ ScratchDB doesn't support/return Cloud data.
 # Cloud scanner:
 This is a feature where the package **continuously scans** the cloud for changes. If any, it runs your code that you specified it. (It's in form of a python decorator). _it might be a bit complex to use but is a great tool!_
 
+## Sample code:
+```python
+@cloud.scan(ID="612229554",delay=1,NewThread=False)
+def hello(change):
+  print(change.var)
+```
+
 ### Data:
 ```python
 Cloud.change_log #list of all changes
