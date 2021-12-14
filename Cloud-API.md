@@ -30,6 +30,7 @@ Cloud = ScraGet.cloud()
 @Cloud.scan(ID="612229554",delay=1,NewThread=False) #params explained below
 def hello(change): #change parameter is automatically passed.
   print(change.var)
+  Cloud.stop = True #this stops the scanning. Don't put if u want to keep scanning
 ```
 #### Parameters:
 `ID` - (str) here, you need to enter the project ID of the project you want to scan. It's mandatory.<br><br>
