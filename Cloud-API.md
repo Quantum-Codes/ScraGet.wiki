@@ -25,8 +25,10 @@ This is a feature where the package **continuously scans** the cloud for changes
 
 ## Sample code:
 ```python
-@cloud.scan(ID="612229554",delay=1,NewThread=False)
-def hello(change):
+from ScraGet import ScraGet
+Cloud = ScraGet.cloud()
+@Cloud.scan(ID="612229554",delay=1,NewThread=False) #params explained below
+def hello(change): #your function with code here
   print(change.var)
 ```
 
