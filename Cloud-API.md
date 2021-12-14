@@ -21,6 +21,7 @@ ScratchDB doesn't support/return Cloud data.
 
 
 # Cloud scanner:
+This is a feature where the package *continuously scans* the cloud for changes. If any, it runs your code that you specified it. (It's in form of a python decorator)
 
 ### Data:
 ```python
