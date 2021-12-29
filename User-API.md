@@ -86,3 +86,9 @@ user_extras.thumbnail
 user_extras.pfp
 user_extras.id
 ```
+For `user_extras.get_followers("Ankit_Anmol")`
+```python
+ser_extras.follow_status_code
+user_extras.profile_response_time
+user_extras.profile_response_object #raw response object
+```
