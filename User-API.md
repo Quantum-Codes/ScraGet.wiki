@@ -56,7 +56,7 @@ from ScraGet import ScraGet #import package
 user_extras = ScraGet.get_user_extra() #create object
 user_extras.get_profile("griffpatch") #update data for profile
 user_extras.get_followers("Ankit_Anmol") #gets followers(takes many APi calls. So it's slow)
-user_extras.get_messages("Scratch")
+user_extras.get_messages("Scratch") #gets message notification count
 print(user_extras.messages, user_extras.follower_count) #print required info from data*
 ```
 ### *Data:
