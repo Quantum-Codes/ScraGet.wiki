@@ -59,16 +59,20 @@ user_extras.get_followers("Ankit_Anmol") #gets followers(takes many APi calls. S
 user_extras.get_messages("Scratch")
 print(user_extras.messages, user_extras.follower_count) #print required info from data*
 ```
-### *Data: (needs to be updated)
+### *Data:
+For `user_extras.get_messages("griffpatch")`
 ```python
 user_extras.messages_response_time
 user_extras.messages_response_object #raw response object
 user_extras.messages_status_code
 user_extras.messages
-
+```
+For `user_extras.get_profile("griffpatch")`
+```python
 user_extras.profile_status_code
 user_extras.profile_response_time
 user_extras.profile_response_object #raw response object
+
 user_extras.label_name
 user_extras.featured_project_data #raw data... better not use this lol
 user_extras.featured_project_id
