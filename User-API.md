@@ -93,7 +93,7 @@ user_extras.followers #list of followers (with people who unfollowed)
 user_extras.follower_count #Number of followers (includes unfollowers too)
 ```
 <br>
-<hr size = 10></hr>
+<hr style="border:2px solid gray"> </hr>
 <br>
 # Example (User API)
 
