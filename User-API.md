@@ -60,7 +60,7 @@ user_extras.get_messages("Scratch") #gets message notification count
 print(user_extras.messages, user_extras.follower_count) #print required info from data*
 ```
 ### *Data:
-For `user_extras.get_messages("griffpatch")`
+#### For `user_extras.get_messages("griffpatch")`
 ```python
 user_extras.messages_response_time
 user_extras.messages_response_object #raw response object
