@@ -19,4 +19,7 @@ while True: #forever loop
   print()
 ```
 
-https://replit.com/@QuantumCodes/ScraGet-Sample-1?v=1
+
+
+
+Run this example here https://replit.com/@QuantumCodes/ScraGet-Sample-1?v=1
