@@ -95,6 +95,7 @@ user_extras.follower_count #Number of followers (includes unfollowers too)
 <br>
 <hr style="border:2px solid gray"> </hr>
 <br>
+
 # Example (User API)
 
 **Aim:**
