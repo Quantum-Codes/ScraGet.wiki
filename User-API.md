@@ -94,6 +94,14 @@ user_extras.follower_count #Number of followers (includes unfollowers too)
 ```
 For `user_extras.check_username("me")`
 ```python
+user_extras.user_response_object
+user_extras.user_response_time
+user_extras.user_status_code
+
+user_extras.username #username 
+user_extras.valid #Whether username is valid or not
+user_extras.taken #whether it's taken or not 
+
 ```
 <br>
 <hr style="border:2px solid gray"> </hr>
