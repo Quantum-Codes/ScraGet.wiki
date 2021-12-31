@@ -2,6 +2,7 @@
 
 **Aim:**
 Inputting a Wrongly capitalized username and converting it to correct one!
+Uses [get_user class](https://github.com/Quantum-Codes/ScraGet/wiki/User-API#scratch)
 
 **Code:**
 ```python
