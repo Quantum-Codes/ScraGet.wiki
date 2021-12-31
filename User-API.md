@@ -67,7 +67,7 @@ user_extras.messages_response_object #raw response object
 user_extras.messages_status_code
 user_extras.messages
 ```
-For `user_extras.get_profile("griffpatch")`
+#### For `user_extras.get_profile("griffpatch")`
 ```python
 user_extras.profile_status_code
 user_extras.profile_response_time
@@ -86,13 +86,13 @@ user_extras.thumbnail
 user_extras.pfp
 user_extras.id
 ```
-For `user_extras.get_followers("Ankit_Anmol")`
+#### For `user_extras.get_followers("Ankit_Anmol")`
 ```python
 user_extras.followers_response_object #list of raw response objects
 user_extras.followers #list of followers (with people who unfollowed)
 user_extras.follower_count #Number of followers (includes unfollowers too)
 ```
-For `user_extras.check_username("me")`
+#### For `user_extras.check_username("me")`
 ```python
 user_extras.user_response_object
 user_extras.user_response_time
