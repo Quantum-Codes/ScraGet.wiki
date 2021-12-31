@@ -92,7 +92,9 @@ user_extras.followers_response_object #list of raw response objects
 user_extras.followers #list of followers (with people who unfollowed)
 user_extras.follower_count #Number of followers (includes unfollowers too)
 ```
-
+<br>
+<br>
+<hr>
 # Example (User API)
 
 **Aim:**
