@@ -93,9 +93,7 @@ user_extras.followers #list of followers (with people who unfollowed)
 user_extras.follower_count #Number of followers (includes unfollowers too)
 ```
 
-# Example:
-
-# Example 1 (User API)
+# Example (User API)
 
 **Aim:**
 Inputting a Wrongly capitalized username and converting it to correct one!
