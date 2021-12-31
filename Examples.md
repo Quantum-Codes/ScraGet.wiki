@@ -5,6 +5,17 @@ Inputting a Wrongly capitalized username and converting it to correct one!
 
 **Code:**
 ```python
+import os
+os.system("pip install ScraGet") #installs this package
+os.system("clear") #clears console/display
+
+from ScraGet import ScraGet #import package
+user = ScraGet.get_user() #create class
+
+while True: #forever loop
+  user.updateScratch(input("Wrongly capitalized username: ")) #ask user then get data
+  print(f"Correct username: {user.username}") #print actual username
+  print()
 ```
 
 https://replit.com/@QuantumCodes/ScraGet-Sample-1?v=1
