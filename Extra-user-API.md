@@ -54,3 +54,31 @@ user_extras.valid #Whether username is valid or not
 user_extras.taken #whether it's taken or not 
 
 ```
+
+
+<br>
+<hr style="border:2px solid gray"> </hr>
+<br>
+
+# Example (User API)
+
+**Aim:**
+Inputting a Wrongly capitalized username and converting it to correct one!
+Uses [get_user class](https://github.com/Quantum-Codes/ScraGet/wiki/User-API#scratch).
+
+**Code:**
+```
+from ScraGet import ScraGet 
+username = ScraGet.get_user_extra()
+
+user = input("Username to check: ").strip()
+username.check_user(user)
+
+if username.valid:
+  if username.taken:
+    print(f"{user} is valid but already taken")
+  else:
+    print(f"{user} is valid and not taken!")
+else:
+  print(f"{user} is invalid..")
+```
