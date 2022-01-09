@@ -63,7 +63,7 @@ user_extras.taken #whether it's taken or not
 # Example (User API)
 
 **Aim:**
-Inputting a username to check if its valid and I'd it's already used or not.
+Inputting a username to check if its valid and if it's already used or not.
 Uses [get_user class](https://github.com/Quantum-Codes/ScraGet/wiki/User-API#scratch).
 
 **Code:**
