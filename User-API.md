@@ -71,8 +71,3 @@ while True: #forever loop
   print(f"Correct username: {user.username}") #print actual username
   print()
 ```
-
-
-
-
-Run this example here https://replit.com/@QuantumCodes/ScraGet-Sample-1?v=1
