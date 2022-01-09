@@ -68,7 +68,7 @@ Inputting a username to check if its valid and if it's already used or not.
 Uses [get_user class](https://github.com/Quantum-Codes/ScraGet/wiki/User-API#scratch).
 
 **Code:**
-```
+```python
 from ScraGet import ScraGet 
 username = ScraGet.get_user_extra()
 
