@@ -54,3 +54,10 @@ project.stats
 project.remix
 project.metadata
 ```
+<br>
+# Project Comments:
+You can get project comments through Scratch API only.
+
+## Scratch:
+```
+```
