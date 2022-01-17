@@ -68,7 +68,8 @@ print(comment.comments,"\nProject creator:",comment.author) #print out the data
 ### Data:
 ```python
 comment.author
-comment.author_status_code
+comment.author_status_code #will only be returned if you didn't enter the author parameter
+comment.author_response_object #will be added in v0.2.4... This will only be returned if you didnt fill author parameter
 
 comment.comments
 comment.response_objects
