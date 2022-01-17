@@ -67,9 +67,9 @@ print(comment.comments,"\nProject creator:",comment.author) #print out the data
 ```
 ### Data:
 ```python
-self.author
-self.author_status_code
+comment.author
+comment.author_status_code
 
-self.comments
-self.response_objects
+comment.comments
+comment.response_objects
 ```
