@@ -66,7 +66,7 @@ comment.get_comments(ID= 431041540, author="Ankit_Anmol", count=1) #get the comm
 print(comment.comments,"\nProject creator:",comment.author) #print out the data
 ```
 ### Data:
-```py
+```python
 self.author
 self.author_status_code
 ```
