@@ -60,4 +60,8 @@ You can get project comments through Scratch API only.
 
 ## Scratch:
 ```
+from ScraGet import ScraGet #import the package
+comment = ScraGet.project_comments() #initialise the class
+comment.get_comments(ID= 431041540, author="Ankit_Anmol", count=1) #get the comments
+print(comment.comments,"\nProject creator:",comment.author) #print out the data
 ```
