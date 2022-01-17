@@ -67,5 +67,6 @@ print(comment.comments,"\nProject creator:",comment.author) #print out the data
 ```
 ### Data:
 ```py
-
+self.author
+self.author_status_code
 ```
