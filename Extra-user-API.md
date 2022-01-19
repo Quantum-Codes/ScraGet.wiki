@@ -42,7 +42,7 @@ user_extras.id
 ```
 #### For `user_extras.get_followers("Ankit_Anmol")`
 ```python
-user_extras.followers_response_object #list of raw response objects
+user_extras.followers_response_objects #list of raw response objects
 user_extras.followers #list of followers (with people who unfollowed)
 user_extras.follower_count #Number of followers (includes unfollowers too)
 ```
