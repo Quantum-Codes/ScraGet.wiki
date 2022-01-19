@@ -31,9 +31,9 @@ def hello(change): #change parameter is automatically passed.
   Cloud.stop = True #this stops the scanning. Don't put if u want to keep scanning
 ```
 #### Parameters:
-`ID` - (str) here, you need to enter the project ID of the project you want to scan. It's mandatory.<br><br>
+`ID` - (str or int) here, you need to enter the project ID of the project you want to scan. It's mandatory.<br><br>
 
-`delay` - (int) You need to set the delay between 2 scans. Note that it's better to set a high delay if this code is going to run for a long time. Better set it to 1 second or more. You will not lose data until 100 people change cloud variables. It's optional. Default=1<br><br>
+`delay` - (int or float) You need to set the delay between 2 scans. Note that it's better to set a high delay if this code is going to run for a long time. Better set it to 1 second or more. You will not lose data until 100 people change cloud variables. It's optional. Default=1.0<br><br>
 
 `NewThread` - (bool) Specify whether you want to create a new thread(it will allow you to run this parallel to your own code) or run in the main thread itself(any code below this will not run). It's optional. Default=True <br><br>
 
