@@ -1,5 +1,6 @@
 # Studios:
-You can get Studio data from only Scratch.
+You can get Studio data from only Scratch.<br>
+Didn't find what you were looking for? Search [here](https://github.com/Quantum-Codes/ScraGet/wiki/Extra-studio-API)
 ## Scratch:
 ```python
 from ScraGet import ScraGet #import package
