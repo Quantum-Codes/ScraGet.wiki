@@ -39,7 +39,7 @@ def hello(change): #change parameter is automatically passed.
 
 ### Data:
 ```python
-Cloud.change_log #list of all changes. Max len = 100
+change.change_log #list of all changes. Max len = 100
 
 #all the below is related to the 1st item of change_log
 change.recent #1st item of the change
