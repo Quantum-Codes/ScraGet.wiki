@@ -1,5 +1,6 @@
 # User:
-You can get User data from both Scratch and ScratchDB
+You can get User data from both Scratch and ScratchDB<br>
+Didn't find what you were looking? Search [here](https://github.com/Quantum-Codes/ScraGet/wiki/Extra-user-API). 
 ## Scratch:
 ```python
 from ScraGet import ScraGet #import package
