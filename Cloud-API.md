@@ -42,13 +42,13 @@ def hello(change): #change parameter is automatically passed.
 Cloud.change_log #list of all changes. Max len = 100
 
 #all the below is related to the 1st item of change_log
-Cloud.recent #1st item of the change
-Cloud.user #person who changed the cloud most recently
-Cloud.type #the action of cloud change (set,delete, etc...)
-Cloud.var #variable name
-Cloud.value #the cloud value
-Cloud.time #time when the change happened
+change.recent #1st item of the change
+change.user #person who changed the cloud most recently
+change.type #the action of cloud change (set,delete, etc...)
+change.var #variable name
+change.value #the cloud value
+change.time #time when the change happened
 
-Cloud.thread #given when NewThread = True. This contains the thread object
-Cloud.stop #this is used to check whether the scanner is running or stopped
+change.thread #given when NewThread = True. This contains the thread object
+change.stop #this is used to check whether the scanner is running or stopped
 ```
