@@ -8,10 +8,10 @@ Didn't find what you were looking for? Search [here](https://github.com/Quantum-
 <!-- #user_extras.get_followers("Ankit_Anmol") #gets followers(takes many APi calls. So it's slow) -->
 ```python
 from ScraGet import ScraGet #import package
-user_extras = ScraGet.studio_extras() #create object
-user_extras.get_projects(30909939,offset=0) #gets a list of projects the user made
+studio_extras = ScraGet.studio_extras() #create object
+studio_extras.get_projects(30909939,offset=0) #gets a list of projects the user made
 studio_extras.get_comments(30909939,count=2)
-print(user_extras.project_count, user_extras.follower_count) #print required info from data*
+print(studio_extras.project_count, studio_extras.follower_count) #print required info from data*
 ```
 ### *Data:
 #### For `studio_extras.get_comments(1881828181828282, count=1)`
