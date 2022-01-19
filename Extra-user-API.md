@@ -1,5 +1,6 @@
 # User Extra:
 Only provided by Scratch.<br>
+Didn't find what you were looking for? Search [here](https://github.com/Quantum-Codes/ScraGet/wiki/User-API). If still you don't  find it, make an [issue](https://github.com/Quantum-Codes/ScraGet/issues)
 
 ## Scratch:
 ```python
