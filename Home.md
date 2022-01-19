@@ -1,6 +1,5 @@
 Welcome to the ScraGet wiki!<br>
 Here is a detailed guide to help you use this package!<br>
-**Docs are completed**
 
 # Install and upgrade
 
