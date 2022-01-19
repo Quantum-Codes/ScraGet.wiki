@@ -17,10 +17,11 @@ print(studio_extras.project_count, studio_extras.follower_count) #print required
 #### For `studio_extras.get_comments(30909939, count=1)`
 ```python
 studio_extras.comments_response_object #raw response object
-studio_extras.comments
+studio_extras.comments #list of comments
 ```
 #### For `studio_extras.get_projects(30909939, offset=0)`
 ```python
 studio_extras.projects_response_object #raw response object
-studio_extras.projects
+studio_extras.projects #list of projects
+studio_extras.project_count #no of projects
 ```
