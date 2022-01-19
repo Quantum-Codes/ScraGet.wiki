@@ -59,9 +59,9 @@ user_extras.taken #whether it's taken or not
 #### For `user_extras.get_projects("Chiroyce")`
 ```python
 user_extras.projects_response_objects
-user_extras.
-user_extras.projects
-user_extras.project_count
+
+user_extras.projects #list of projects 
+user_extras.project_count #no of projects 
 ```
 
 <br>
