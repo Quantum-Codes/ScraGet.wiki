@@ -14,8 +14,13 @@ studio_extras.get_comments(30909939,count=2)
 print(studio_extras.project_count, studio_extras.follower_count) #print required info from data*
 ```
 ### *Data:
-#### For `studio_extras.get_comments(1881828181828282, count=1)`
+#### For `studio_extras.get_comments(30909939, count=1)`
 ```python
 studio_extras.comments_response_object #raw response object
 studio_extras.comments
+```
+#### For `studio_extras.get_projects(30909939, offset=0)`
+```python
+studio_extras.projects_response_object #raw response object
+studio_extras.projects
 ```
