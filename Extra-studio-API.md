@@ -9,8 +9,9 @@ Didn't find what you were looking for? Search [here](https://github.com/Quantum-
 ```python
 from ScraGet import ScraGet #import package
 user_extras = ScraGet.studio_extras() #create object
-user_extras.get_projects("Chiroyce") #gets a list of projects the user made
-print(user_extras.messages, user_extras.follower_count) #print required info from data*
+user_extras.get_projects(30909939,offset=0) #gets a list of projects the user made
+studio_extras.get_comments(30909939,count=2)
+print(user_extras.project_count, user_extras.follower_count) #print required info from data*
 ```
 ### *Data:
 #### For `studio_extras.get_comments(1881828181828282, count=1)`
