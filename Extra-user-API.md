@@ -5,7 +5,7 @@ Didn't find what you were looking for? Search [here](https://github.com/Quantum-
 ## Scratch:
 ```python
 from ScraGet import ScraGet #import package
-user_extras = ScraGet.get_user_extra() #create object
+user_extras = ScraGet.user_extras() #create object
 user_extras.get_profile("griffpatch") #update data for profile
 user_extras.get_followers("Ankit_Anmol") #gets followers(takes many APi calls. So it's slow)
 user_extras.get_messages("Scratch") #gets message notification count
