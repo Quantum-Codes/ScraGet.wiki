@@ -10,7 +10,7 @@ Didn't find what you were looking for? Search [here](https://github.com/Quantum-
 from ScraGet import ScraGet #import package
 studio_extras = ScraGet.studio_extras() #create object
 studio_extras.get_projects(30909939,offset=0) #gets a list of projects the user made
-studio_extras.get_comments(30909939,count=2)
+studio_extras.get_comments(30909939,count=2) #gets a list of comments of the studio 
 print(studio_extras.project_count, studio_extras.follower_count) #print required info from data*
 ```
 ### *Data:
