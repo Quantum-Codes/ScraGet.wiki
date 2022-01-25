@@ -1,6 +1,6 @@
 Welcome to the ScraGet wiki!<br>
 Here is a detailed guide to help you use this package!<br>
-
+```⚠️The wiki is only to be referred for the latest version. Old versions wiki doesn't exist⚠️```
 # Install and upgrade
 
 ## Installation: (in terminal)
