@@ -82,7 +82,7 @@ comment.response_objects
 # Example (User API)
 
 **Aim:**
-Getting project description and title from project ID:\n
+Getting project description and title from project ID.
 Uses [get_project class](https://github.com/Quantum-Codes/ScraGet/wiki/Project-API#scratch).
 
 **Code:**
