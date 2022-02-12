@@ -87,4 +87,8 @@ Uses [get_project class](https://github.com/Quantum-Codes/ScraGet/wiki/Project-A
 
 **Code:**
 ```python
+from ScraGet import ScraGet #import package
+project = ScraGet.get_project() #create object
+project.updateScratch(476678019) #update data
+print(f"Title: {project.title}\nDesc:{project.description}") #print required info from data*
 ```
